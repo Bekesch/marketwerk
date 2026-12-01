@@ -20,6 +20,9 @@
 - [Partnerships](https://marketwerk.com/services/crypto-partnerships-affiliates/): Comparison platforms, crypto portals, affiliates, co-marketing and events – partnerships for visibility, discovery and backlinks. (German: https://marketwerk.com/de/leistungen/krypto-partnerschaften-affiliates/)
 - [Community Building](https://marketwerk.com/services/crypto-community-management/): German-speaking communities on Telegram, Discord and X: moderation, AMAs, meetups, ambassador programs and scam prevention. (German: https://marketwerk.com/de/leistungen/krypto-community-management/)
 
+## Tools
+- [MiCA marketing check](https://marketwerk.com/tools/mica-checklist/): Free 12-question self-assessment for crypto marketing in Germany under MiCA – authorization, white paper, ad labeling, misleading claims, risk notes, creators, affiliates, ad platforms and approval process. Score from 0 to 100 plus concrete to-dos; runs in the browser, nothing stored. Not legal advice. (German: https://marketwerk.com/de/tools/mica-checkliste/)
+
 ## Case study
 - [Waltio – German market entry](https://marketwerk.com/case-studies/waltio/): France’s #1 crypto tax tool entered a German market held by local incumbents. Within 6–8 months we built the credibility and visibility Waltio needed – from SEO and launch PR to partnerships and a weekly YouTube channel. Results: 70+ media publications, 1M+ impressions, 10,000+ YouTube views, Top 3 rankings on selected comparison platforms, #3 organic ranking for crypto tax topics within a few months.
 

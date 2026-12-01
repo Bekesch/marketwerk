@@ -323,6 +323,50 @@ A: Through clear paths, not hard selling. Onboarding messages point to tutorials
 Q: Do you work with token projects and DeFi communities?
 A: Brands we have worked with include Waltio, ether.fi, Blever, Nest Collective and Anon Summit; for every new project, we decide case by case. Token communities need extra care: no price predictions from the team, claims consistent with MiCA where it applies and strict scam prevention. We only take on communities we can run credibly and responsibly.
 
+# Tool: MiCA marketing check – https://marketwerk.com/tools/mica-checklist/
+
+12 questions, about 3 minutes: check whether your ads, creator campaigns and partner content in Germany meet MiCA’s marketing rules – with a score from 0 to 100 and concrete to-dos.
+
+German version: https://marketwerk.com/de/tools/mica-checkliste/
+
+## Questions
+1. Are you allowed to offer your crypto services to clients in Germany? (critical) – MiCA authorization as a crypto-asset service provider (CASP) from BaFin – or from another EU authority, passported to Germany. Germany’s transitional period has ended. “Not relevant” if you don’t provide crypto services yourself. If not: Clarify your authorization status before any campaign aimed at Germany – marketing services you may not offer is the biggest risk of all. Check the ESMA register and get legal advice.
+2. If you market your own token: is the white paper published before any marketing goes out? (critical) – Where MiCA requires a crypto-asset white paper, marketing may only start once it is published. “Not relevant” if you don’t have your own token. If not: Pause token campaigns until the white paper is published (Art. 7 MiCA) – and make sure every claim can be traced back to it.
+3. Is every ad, sponsored post and creator video clearly recognizable as marketing? – In Germany with labels like „Werbung“ or „Anzeige“ – visible at first glance, not hidden at the end of a hashtag list. If not: Label every paid asset in German, right at the start: „Werbung“ or „Anzeige“. “#ad” at the end of a caption is risky with a German audience.
+4. Do you avoid promises like guaranteed returns, “risk-free” or “can only go up”? (critical) – MiCA requires marketing to be fair, clear and not misleading. Every claim must be true and verifiable today. If not: Remove guarantees, absolutes and price predictions from all assets. Replace them with specific, verifiable facts about your product.
+5. Are risks shown right next to every mention of returns, staking rewards or APY? – Not in a footnote three clicks away – where the reward is, the risk should be too. If not: Put a short, clear risk statement directly next to every mention of returns, rewards or performance – in ads, landing pages and creator scripts.
+6. Does your marketing match the white paper on features, rights, rewards and risks? – Marketing must not promise more than the white paper says. “Not relevant” if no white paper is required. If not: Compare your key messages line by line with the white paper and fix every claim that goes further than the document.
+7. Does your marketing include the mandatory elements for your role and token type? – For example a reference to the white paper, contact details and the statement that no authority has reviewed or approved the marketing. Details depend on Art. 7, 29, 53 or 66 MiCA. If not: Build a mandatory-elements block for your role (issuer, offeror or CASP) and token type – and add it as a template to every format.
+8. Do you avoid anything that suggests BaFin or another authority endorses you? (critical) – For example “BaFin-approved investment”, authority logos or a license shown like a quality seal. If not: Mention your authorization only factually – e.g. “authorized by BaFin as a crypto-asset service provider under MiCA” – and remove authority logos and seal-like badges.
+9. Do you brief creators and KOLs in writing and check their content before it goes live? – Paid creator content counts as your marketing – including labeling, risk notes and no return promises. If not: Use a written creator brief with do’s and don’ts, mandatory labels and risk notes – and approve every script or draft before it is published.
+10. Do you control what affiliates and partners say about you? – With clear rules, approved creatives and the option to have content removed. If not: Add marketing rules to every affiliate and partner agreement, provide approved creatives and secure the right to have non-compliant content taken down.
+11. Do your paid ads meet each platform’s crypto policy and target only countries you are authorized for? – Google, Meta, X and others have their own rules for crypto ads – Google, for example, requires MiCA authorization for many ads in the EU. If not: Check the current crypto policy of every ad platform before you plan budgets, complete any required certification and limit targeting to countries your authorization covers.
+12. Is there a sign-off process – and do you archive brief, approval and final version of every asset? – Ideally with compliance or legal on board. If questions come up later, you can show who approved what and when. If not: Set up a simple approval flow (marketing → compliance → go-live) and store brief, approval and final version of every asset in one place.
+
+## Scoring
+Yes = full points, Partly / unsure = half, No = none, Not relevant = not scored. Result on a scale from 0 to 100: Solid foundation (85+), Gaps to close, High risk (below 50, or any "No" on a critical point).
+
+## FAQ
+### Is the MiCA check legal advice?
+No. The check is a structured self-assessment based on MiCA’s marketing rules and German advertising law. It shows where you should take a closer look, but it does not replace a review by qualified legal counsel.
+
+### Who is the check for?
+For exchanges, brokers, wallets, token projects and fintechs that market crypto products to people in Germany or the wider DACH region – and for the agencies and creators working for them.
+
+### Does MiCA also apply in Austria and Switzerland?
+In Austria, yes: MiCA applies directly and the FMA is the competent authority. Switzerland is not part of the EU; FINMA supervises crypto under Swiss rules there. For Swiss campaigns, check the local requirements separately.
+
+### Are my answers stored?
+No. The check runs entirely in your browser. Only if you actively send us your result do we receive your answers together with your name and email.
+
+### How is the score calculated?
+Every answer earns points: “Yes” gives full points, “Partly / unsure” half, “No” none – “Not relevant” is left out. The result is shown on a scale from 0 to 100. Critical points weigh heavier: authorization, white paper, misleading promises and implied approval by authorities. A “No” on one of them always means “High risk”.
+
+### What should I do with a low score?
+Start with the critical to-dos, then work through the rest before your next campaign in Germany. If you want support: we build MiCA-compliant briefs, creator guidelines and approval processes into every PR, creator and go-to-market campaign – send us your result or book a free call.
+
+This check is general guidance for a self-assessment, not legal advice.
+
 # Case study: Waltio – https://marketwerk.com/case-studies/waltio/
 France’s #1 crypto tax tool entered a German market held by local incumbents. Within 6–8 months we built the credibility and visibility Waltio needed – from SEO and launch PR to partnerships and a weekly YouTube channel.
 - The company: France’s #1 crypto tax tool, with 150,000+ users. Entering a German market held by local incumbents with a decade of brand, SEO and industry relationships.

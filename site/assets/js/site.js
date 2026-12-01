@@ -381,3 +381,78 @@
   sec.addEventListener('mouseleave', function () { hold = false; restart(); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; restart(); }, { threshold: 0.35 }).observe(box);
 })();
+
+/* ---------------- MiCA check (tool) ---------------- */
+(function () {
+  var form = document.querySelector('[data-mica-check]'); if (!form) return;
+  var qs = [].slice.call(form.querySelectorAll('.mc-q')), total = qs.length;
+  var side = document.querySelector('.mc-side'), count = document.querySelector('[data-mc-count]'), bar = document.querySelector('[data-mc-bar]');
+  var showBtn = form.querySelector('[data-mc-show]'), left = form.querySelector('[data-mc-left]'), leftTpl = form.getAttribute('data-left');
+  var result = document.querySelector('[data-mc-result]'), verdict = document.querySelector('[data-mc-verdict]');
+  var todos = document.querySelector('[data-mc-todos]'), summary = document.querySelector('[data-mc-summary]');
+  var POINTS = { yes: 2, partly: 1, no: 0 };
+  function val(q) { var c = q.querySelector('input:checked'); return c ? c.value : null; }
+  function evaluate(onlyAnswered) {
+    var pts = 0, max = 0, critNo = false, critPartly = false, answered = 0;
+    qs.forEach(function (q) {
+      var v = val(q); if (!v) return; answered++;
+      if (v === 'na') return;
+      pts += POINTS[v]; max += 2;
+      if (q.hasAttribute('data-critical')) { if (v === 'no') critNo = true; if (v === 'partly') critPartly = true; }
+    });
+    var pct = max ? Math.round(100 * pts / max) : 100;
+    var state = (critNo || pct < 50) ? 'red' : (critPartly || pct < 85) ? 'yellow' : 'green';
+    return { answered: answered, pct: pct, state: answered ? state : '' };
+  }
+  function update() {
+    var r = evaluate();
+    count.textContent = r.answered; bar.style.width = (100 * r.answered / total) + '%';
+    if (r.state) side.setAttribute('data-state', r.state); else side.removeAttribute('data-state');
+    qs.forEach(function (q) { q.classList.toggle('is-done', !!val(q)); });
+    var n = total - r.answered;
+    showBtn.disabled = n > 0;
+    left.textContent = n > 0 ? leftTpl.replace('{n}', n) : '';
+  }
+  form.addEventListener('change', update);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { side.classList.toggle('is-on', e[0].isIntersecting); }, { rootMargin: '-30% 0px -30% 0px' }).observe(form);
+  else side.classList.add('is-on');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var r = evaluate(); if (r.answered < total) return;
+    var data = verdict.querySelector('[data-res="' + r.state + '"]');
+    verdict.setAttribute('data-state', r.state);
+    verdict.querySelector('[data-mc-title]').textContent = data.getAttribute('data-title');
+    verdict.querySelector('[data-mc-text]').textContent = data.textContent;
+    verdict.querySelector('[data-mc-score]').textContent = r.pct;
+    var arc = verdict.querySelector('[data-mc-arc]');
+    if (arc) { arc.setAttribute('stroke-dasharray', '0 100'); setTimeout(function () { arc.setAttribute('stroke-dasharray', Math.max(r.pct, 1) + ' 100'); }, 350); }
+    var open = qs.filter(function (q) { var v = val(q); return v === 'no' || v === 'partly'; });
+    open.sort(function (a, b) {
+      var ca = a.hasAttribute('data-critical') ? 0 : 1, cb = b.hasAttribute('data-critical') ? 0 : 1;
+      if (ca !== cb) return ca - cb;
+      return (val(a) === 'no' ? 0 : 1) - (val(b) === 'no' ? 0 : 1);
+    });
+    todos.innerHTML = '';
+    if (!open.length) { var li0 = document.createElement('li'); li0.className = 'mc-todo-none'; li0.textContent = todos.getAttribute('data-none'); todos.appendChild(li0); }
+    open.forEach(function (q) {
+      var li = document.createElement('li'); li.className = 'mc-todo' + (val(q) === 'no' ? ' is-no' : '');
+      var h = document.createElement('p'); h.className = 'mc-todo-q'; h.textContent = q.querySelector('.mc-qt').textContent;
+      if (q.hasAttribute('data-critical')) { var b = document.createElement('span'); b.className = 'mc-badge'; b.textContent = todos.getAttribute('data-crit'); h.appendChild(b); }
+      var p = document.createElement('p'); p.textContent = q.querySelector('.mc-tip').textContent;
+      var a = document.createElement('a'); a.href = q.getAttribute('data-link'); a.textContent = todos.getAttribute('data-more') + ' →';
+      li.appendChild(h); li.appendChild(p); li.appendChild(a); todos.appendChild(li);
+    });
+    var lines = ['MiCA check: ' + r.state.toUpperCase() + ' (' + r.pct + '/100)'];
+    qs.forEach(function (q, i) { var c = q.querySelector('input:checked'); lines.push((i + 1) + '. ' + q.querySelector('.mc-qt').textContent + ' → ' + c.nextElementSibling.textContent); });
+    if (summary) summary.value = lines.join('\n');
+    result.hidden = false;
+    result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setTimeout(function () { result.focus({ preventScroll: true }); }, 400);
+  });
+  var restart = document.querySelector('[data-mc-restart]');
+  if (restart) restart.addEventListener('click', function () {
+    form.reset(); update(); result.hidden = true;
+    document.getElementById('mc-check').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  update();
+})();
