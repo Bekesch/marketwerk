@@ -383,6 +383,100 @@ Results: 70+ Media publications · 1M+ Impressions across channels · 10000+ You
 Testimonial: "Michael helped us identify if Waltio can successfully find product-market fit in Germany in only a couple of months. Very dedicated and always reliable." – Loïc Souvignet, Head of Marketing, Waltio
 
 # Guides
+## DAC8 crypto reporting: what crypto providers in Germany must do now – https://marketwerk.com/blog/dac8-crypto-reporting/
+
+Published 2026-12-01 · German version: https://marketwerk.com/de/blog/dac8-krypto/
+
+DAC8 crypto reporting is now reality: since 1 January 2026, crypto providers serving users in the EU have to collect tax information from their customers and report their transactions to the tax authorities. In Germany, the rules sit in the Crypto-Asset Tax Transparency Act (Kryptowerte-Steuertransparenzgesetz, KStTG), and the first reports are due at the Federal Central Tax Office (BZSt) by 31 July 2027. For crypto brands, DAC8 is not just a compliance project – it changes onboarding, user communication and trust. Here is what it means and what to do in the coming months.
+
+## What DAC8 is
+
+DAC8 is the eighth amendment to the EU Directive on Administrative Cooperation in the field of taxation – Directive (EU) 2023/2226. It brings the OECD’s Crypto-Asset Reporting Framework (CARF) into EU law. The idea is simple: tax authorities should see crypto holdings and transactions as clearly as they have seen bank accounts for years under the international Common Reporting Standard.
+
+Germany implemented DAC8 with the KStTG of 22 December 2025, which entered into force on 24 December 2025. You can read the full text on gesetze-im-internet.de; the BZSt explains the procedure on its DAC8 page.
+
+## Key dates for Germany
+
+DateWhat happens
+
+- 1 January 2026: Rules apply. New customers have to provide a self-certification with tax residence and tax ID at onboarding.
+
+- 13 May 2026: The BZSt opened its registration form for crypto providers that have to register in Germany.
+
+- 1 January 2027: Self-certifications for existing customers should be in place, according to most guidance.
+
+- 31 July 2027: First report to the BZSt, covering calendar year 2026. After that, reports follow every year.
+
+Exact obligations depend on your licence, your setup and your customer base – confirm the deadlines that apply to you with your tax advisor.
+
+## Who has to report
+
+DAC8 applies to crypto-asset service providers that carry out exchange or transfer transactions for customers: exchanges, brokers, custodial wallets and similar platforms. Providers authorised under MiCA report in the member state that authorised them.
+
+The part many international brands overlook: providers from outside the EU are covered too if they serve customers in the EU. They have to register in an EU member state and report there – in Germany, with the BZSt. If you plan to enter the German market, DAC8 belongs on your launch checklist right next to MiCA. Our go-to-market playbook for Germany shows where both fit in.
+
+## What gets reported
+
+- About the user: name, address, date of birth, country of tax residence and tax identification number.
+
+- About transactions: exchanges between crypto and fiat, exchanges between crypto-assets and transfers – including transfers to external wallets – aggregated per crypto-asset for the year.
+
+The BZSt stores the reports for ten years and shares them with the tax authorities of other EU member states where users are resident. In practice, the German tax office will know about crypto activity it previously had to ask for.
+
+## What changes for users
+
+For users, DAC8 shows up as an extra step: a self-certification with their tax residence and tax ID – at sign-up for new customers, via requests during 2026 for existing ones. If a user does not provide a valid self-certification despite reminders, the provider must block reportable transactions; in Germany, at the earliest 60 and at the latest 90 days after the first request.
+
+Users carry risk, too: the KStTG provides for fines of up to €50,000 for incorrect or incomplete self-certifications, and even gross negligence can be enough. Providers also have to inform their users about the reporting before the first report is sent.
+
+## Why DAC8 is a marketing topic
+
+From a go-to-market perspective, DAC8 touches three things that decide growth in Germany:
+
+- Onboarding friction: every additional field in sign-up costs conversions. A tax ID request without explanation looks suspicious – a well-explained one looks professional.
+
+- User uncertainty: headlines like “the tax office now sees everything” create fear, support tickets and community questions. Some users will look for platforms that promise to “not report” – usually the wrong signal.
+
+- Demand for tax help: when reporting is automatic, correct tax returns become more urgent. Tax tools, guides and advisors gain relevance – which is why tax topics already rank and convert well in Germany. Our work with crypto tax software Waltio reached a #3 organic ranking for crypto tax topics within a few months.
+
+## Seven steps for crypto brands
+
+- Rewrite the self-certification step in plain German. Explain why you ask, what users need (the German tax ID has 11 digits and appears on the income tax assessment or the annual payroll tax certificate) and what happens with the data. Then measure the drop-off at this step.
+
+- Run an existing-user campaign now. With 1 January 2027 approaching, send a short sequence – email, in-app banner, push – with a clear deadline and the consequence of blocked transactions, without scare tactics.
+
+- Publish a German DAC8 FAQ page. Users search for “DAC8 Krypto” – a clear page answers them, cuts support tickets and can rank. Link it from the app, emails and help centre.
+
+- Brief support and community moderators. Give your team on Telegram, Discord and X approved answers, escalation paths and a clear line: you explain the process, you don’t give tax advice.
+
+- Turn compliance into trust – factually. “We meet our reporting obligations under DAC8” is a fair statement. “100% tax-safe” is not. MiCA’s marketing rules apply to these messages too – see our guide to MiCA marketing rules or run the MiCA check.
+
+- Partner with tax tools and advisors. Transaction exports, partner discounts or joint webinars help users and bring new ones – plan them for the German crypto tax season.
+
+- Never market loopholes. “No reporting” or “anonymous trading” messages attract the wrong users, can be misleading and put your licence and partnerships at risk.
+
+## Austria and Switzerland
+
+Austria is an EU member, so DAC8 applies there as well; check the national implementation and procedures with the Austrian Ministry of Finance. Switzerland is not part of the EU, so DAC8 does not apply directly – but Switzerland is implementing the OECD standard CARF on its own timeline. If you serve all of DACH, plan with three sets of procedures; our DACH market comparison shows the other differences.
+
+This article is general information about DAC8 and the KStTG, not tax or legal advice. Rules and administrative practice evolve – work with a qualified tax advisor and check the BZSt’s current guidance.
+
+We build DAC8 communication into go-to-market launches, German content and SEO and community management. Need a plan for your users? Book an intro call.
+
+## FAQ
+
+### When is the first DAC8 report due in Germany?
+By 31 July 2027, to the Federal Central Tax Office (BZSt). It covers calendar year 2026, the first year in which the rules apply. After that, a report is due every year.
+
+### Do crypto platforms from outside the EU have to report under DAC8?
+Yes, if they serve customers in the EU. They have to register in an EU member state and report there – in Germany, with the BZSt. For international brands entering Germany, DAC8 is part of the launch preparation, just like MiCA.
+
+### What happens if a user doesn’t provide their tax ID?
+The provider must remind the user. If there is still no valid self-certification, reportable transactions have to be blocked – in Germany at the earliest 60 and at the latest 90 days after the first request. Incorrect or incomplete self-certifications can also lead to fines for users of up to €50,000.
+
+### Is DAC8 the same as MiCA?
+No. MiCA regulates who may offer crypto services and how they must behave, including marketing. DAC8 regulates tax reporting. Both apply side by side: a provider authorised under MiCA is generally also a reporting provider under DAC8.
+
 ## How to enter the German crypto market: a go-to-market playbook for 2026 – https://marketwerk.com/blog/enter-german-crypto-market/
 Key takeaways:
 - Germany is Europe's largest economy and one of its biggest crypto markets, and its demanding users and strict regulation make it a strong test case for any European rollout.
