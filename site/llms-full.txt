@@ -437,7 +437,7 @@ From a go-to-market perspective, DAC8 touches three things that decide growth in
 
 - User uncertainty: headlines like “the tax office now sees everything” create fear, support tickets and community questions. Some users will look for platforms that promise to “not report” – usually the wrong signal.
 
-- Demand for tax help: when reporting is automatic, correct tax returns become more urgent. Tax tools, guides and advisors gain relevance – which is why tax topics already rank and convert well in Germany. Our work with crypto tax software Waltio reached a #3 organic ranking for crypto tax topics within a few months.
+- Demand for tax help: when reporting is automatic, correct tax returns become more urgent. Tax tools, guides and advisors gain relevance – which is why tax topics already rank and convert well in Germany.
 
 ## Seven steps for crypto brands
 
