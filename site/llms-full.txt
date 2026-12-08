@@ -383,6 +383,113 @@ Results: 70+ Media publications · 1M+ Impressions across channels · 10000+ You
 Testimonial: "Michael helped us identify if Waltio can successfully find product-market fit in Germany in only a couple of months. Very dedicated and always reliable." – Loïc Souvignet, Head of Marketing, Waltio
 
 # Guides
+## Finfluencer rules for crypto in the EU: what BaFin and ESMA expect from creators and brands – https://marketwerk.com/blog/finfluencer-rules-crypto-eu/
+
+Published 2026-12-08 · German version: https://marketwerk.com/de/blog/finfluencer-regeln-bafin/
+
+Finfluencer rules for crypto in the EU are no longer a grey zone. In January 2026, ESMA and BaFin published a factsheet for financial influencers, BaFin’s own surveys show how strongly creators drive crypto purchases in Germany, and MiCA makes crypto brands responsible for the marketing they commission. There is still no single “finfluencer law” – but the existing rules already cover YouTube videos, TikToks, X threads and Telegram posts. Here is what BaFin and ESMA expect from creators and brands, and how to run creator campaigns in Germany that grow your user base without legal risk.
+
+## Why finfluencers are on the radar
+
+For younger investors, social media has become a main source of financial information. In its representative 2024 consumer survey, BaFin found that investors who had received information from finfluencers were far more likely to hold crypto: 48% compared with 13% among those who had not. BaFin lists the influence of social media on crypto investments as one of its focus risks for 2026 and has announced spot checks of German-speaking finfluencers on YouTube and Instagram. A further BaFin survey of crypto investors, published in October 2026, came to the same conclusion: finfluencers strongly influence crypto decisions.
+
+At EU level, the three European Supervisory Authorities warned consumers in October 2025 about crypto risks, including aggressive promotion by finfluencers on social media.
+
+## Which rules apply
+
+Germany has no dedicated finfluencer law, and BaFin has said that it does not see an urgent need for one, because the existing rules already apply to social media. For crypto campaigns, four layers matter:
+
+- MiCA marketing rules (Art. 7, 29, 53, 66): Marketing for crypto-assets and crypto services must be identifiable as marketing, fair, clear and not misleading, and consistent with the white paper. Binds issuers, offerors and crypto-asset service providers – and the content they commission.
+
+- MiCA market abuse rules (Art. 86–92): Bans market manipulation, including voicing an opinion on a crypto-asset after taking a position in it and profiting from the price impact without properly disclosing that conflict. Binds everyone, creators included.
+
+- Market Abuse Regulation (MAR), Art. 20: Investment recommendations on financial instruments – such as crypto ETPs or shares – must be presented objectively and disclose conflicts of interest.
+
+- Unfair competition law (UWG) and media law: Commercial content must be recognisable as advertising – the basis for “Werbung” and “Anzeige” labels in Germany.
+
+The full MiCA text is on EUR-Lex; our guide to MiCA marketing rules explains the brand side in more detail.
+
+## What ESMA and BaFin expect from creators
+
+In January 2026, ESMA published the factsheet “Finfluencers – tips for responsible promotion”, and BaFin released the German version on 9 January 2026. It is guidance, not a new law, but it shows clearly what supervisors look for:
+
+- Responsibility: creators are responsible for their posts, even without a finance qualification.
+
+- Honesty and clarity: separate facts from opinions, and don’t fake expertise. Only talk about products you understand.
+
+- Disclosure: say if you are paid – money, gifts, free tokens or other benefits – and disclose conflicts of interest, including your own investments in what you promote.
+
+- Risks: show the risks, including the possibility of losing up to 100% of the money invested. The factsheet names volatile crypto-assets explicitly as a high-risk product.
+
+- No personal advice: don’t tell individual followers what to buy.
+
+In an August 2026 BaFin Journal article, BaFin summarised its expectations around competence, transparency, fairness and risk awareness. A line like “not financial advice” doesn’t change that.
+
+## When a post becomes regulated activity
+
+BaFin’s view is that most finfluencers do not give investment advice in the legal sense, because they don’t make personal recommendations based on a follower’s individual situation. That changes when a creator goes further: personal portfolio tips in direct messages, paid groups with buy and sell calls tailored to members, or taking and passing on orders.
+
+For crypto-assets, MiCA lists “providing advice on crypto-assets”, “reception and transmission of orders” and “placing of crypto-assets” as services that need authorisation. A creator who drifts into these activities may need a licence – and the brand paying them carries the reputational risk. Keep creators on the content side and leave advice and order handling to your licensed setup.
+
+## Labelling ads in Germany
+
+Separately from financial regulation, German unfair competition law requires commercial content to be recognisable. Since the Federal Court of Justice’s influencer rulings of 9 September 2021 (including I ZR 90/20), the rule of thumb is clear: if a creator receives any consideration, the post must be labelled as advertising. That includes money, free tokens, trips, event tickets and affiliate commissions.
+
+In practice, that means “Werbung” or “Anzeige” at the very start of the post – not hidden in the hashtags at the end – plus the platform’s paid-partnership label. In videos, say it out loud and show it on screen. For a German audience, use the German terms; an English “#ad” alone is a weaker choice.
+
+## What brands are responsible for
+
+This is the point many international crypto brands underestimate: a sponsored creator post is your marketing communication. Under Article 7 MiCA it must be clearly identifiable, fair, clear and not misleading, consistent with your white paper and point to it. Crypto-asset service providers have the same duty under Article 66.
+
+ESMA added in its July 2025 statement that marketing should make clear whether a product or service is regulated – relevant when a creator for a licensed platform promotes features that fall outside the licence. You cannot outsource this responsibility by handing out a referral link: claims like “safe”, “guaranteed yield” or “approved by BaFin” in your campaign are your problem.
+
+## Checklist for creator campaigns
+
+- Vet creators before the briefing. Review the last 6–12 months: undisclosed promotions, memecoin pumps, paid signal groups or deleted posts are red flags. Our guide to choosing KOLs in Germany covers the commercial side.
+
+- Put disclosure into the contract. Define the label format, the duty to disclose own holdings, no trading in the promoted asset around publication, approval rights and takedown rules.
+
+- Brief facts, not scripts. Provide approved claims, a list of banned words (“guaranteed”, “risk-free”, “next 100x”), a mandatory risk line including possible total loss, and the link to your white paper or licence information.
+
+- Label from the first second. “Werbung” or “Anzeige” at the start, platform label switched on, spoken mention in videos, affiliate links marked as such.
+
+- Drop pressure tactics. No countdowns, “buy before it pumps” or price targets.
+
+- Review and archive. Approve drafts before they go live, save the final posts as screenshots or recordings.
+
+- Brief your community team. Moderators on Telegram, Discord and X need approved answers and a clear line: no price predictions, no personal advice.
+
+- Measure quality, not just clicks. Verified sign-ups, completed KYC and retention show whether a creator brings the users you want.
+
+Before your next campaign, run our free MiCA marketing check – it covers creators, affiliates and labelling in twelve questions.
+
+## Austria, Switzerland and the EU outlook
+
+In Austria, MiCA and the ESMA guidance apply in the same way; the FMA has published the factsheet for finfluencers as well. Switzerland is not part of the EU, so MiCA does not apply there – Swiss financial services and unfair competition rules do. If your creators target Swiss followers, have this checked locally; our DACH market comparison shows the other differences.
+
+Across Europe, the direction is clear. In December 2025, the EU institutions reached a political agreement on the Retail Investment Strategy, which also addresses finfluencers. And in its response to the MiCA review, ESMA called for stricter rules for crypto marketing by influencers and other third parties.
+
+This article is general information about finfluencer and marketing rules in Germany and the EU, not legal advice. Rules and supervisory practice evolve – work with qualified legal counsel and check BaFin’s and ESMA’s current guidance.
+
+We plan creator campaigns with these rules built in – from KOL and influencer marketing to the go-to-market strategy and community management. Want to set up your creator programme for Germany? Book an intro call.
+
+## FAQ
+
+### Do finfluencers need a BaFin licence?
+Usually not for general content. According to BaFin, most finfluencers do not give investment advice in the legal sense because they don’t make personal recommendations. A licence can become necessary when a creator gives individual advice, handles orders or places crypto-assets – for crypto, these are authorised services under MiCA.
+
+### How must sponsored crypto posts be labelled in Germany?
+Clearly and at the start: “Werbung” or “Anzeige” at the beginning of the post, the platform’s paid-partnership label and, in videos, a spoken and visible note. This applies as soon as the creator receives any consideration – money, free tokens, trips or affiliate commissions.
+
+### Is the brand responsible for what an influencer says?
+Yes, to a large extent. Under MiCA, a sponsored post is the brand’s marketing communication and must be identifiable, fair, clear, not misleading and consistent with the white paper. Contracts, briefings and approval before publishing are the brand’s main tools to stay in control.
+
+### Do creators have to disclose their own crypto holdings?
+ESMA and BaFin expect creators to disclose conflicts of interest, including their own investments in what they promote. Under MiCA’s market abuse rules, voicing an opinion on a crypto-asset after taking a position and profiting from the price impact without proper disclosure can count as market manipulation.
+
+### Does “not financial advice” protect creators and brands?
+No. A disclaimer does not change what a post says. If the content is misleading, the risks are missing or the payment is hidden, the rules are broken regardless of the disclaimer.
+
 ## DAC8 crypto reporting: what crypto providers in Germany must do now – https://marketwerk.com/blog/dac8-crypto-reporting/
 
 Published 2026-12-01 · German version: https://marketwerk.com/de/blog/dac8-krypto/
